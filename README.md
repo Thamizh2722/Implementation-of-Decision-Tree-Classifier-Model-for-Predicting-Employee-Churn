@@ -7,11 +7,12 @@ To write a program to implement the Decision Tree Classifier Model for Predictin
 1. Hardware – PCs
 2. Anaconda – Python 3.7 Installation / Jupyter notebook
 
-## Algorithm
-1. 
-2. 
-3. 
-4. 
+## Algorithm:
+
+1. Import the required libraries and load the Employee dataset from the CSV file.
+2. Preprocess the data by encoding the salary column and select the required input features and target variable.
+3. Split the dataset into training and testing sets, train the Decision Tree Classifier, and calculate its accuracy.
+4. Predict employee status using the trained model and visualize the decision tree. 
 
 ## Program:
 ```
@@ -56,7 +57,8 @@ plt.show()
 ```
 
 ## Output:
-"C:\Users\acer\OneDrive\Documents\exp 8 ml.pdf"
+<img width="948" height="525" alt="image" src="https://github.com/user-attachments/assets/ccb4decf-d9ea-4e18-9400-b94a70005e8f" />
+
 
 
 ## Result:
